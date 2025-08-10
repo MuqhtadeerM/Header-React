@@ -5,7 +5,7 @@ import { FaBars, FaChevronRight, FaSearch, FaTimes } from "react-icons/fa";
 export default function Header() {
   const [menu, setMenu] = useState(false);
   const [activeItem, setActiveItem] = useState(null);
-  
+
   const navItems = [
     "Legal",
     "Tax & Accounting",
